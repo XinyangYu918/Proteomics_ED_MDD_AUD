@@ -1,5 +1,3 @@
-# proteomics_ED_MDD_AUD
-
 # Shared and distinct plasma proteomic signatures across eating disorders, depression and alcohol use disorder
 
 This repository accompanies a plasma proteomics study of anorexia nervosa, bulimia nervosa, major depressive disorder and alcohol use disorder. 
