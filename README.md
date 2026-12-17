@@ -7,9 +7,8 @@ We also trained elastic-net classifiers, evaluated proteomic scores in participa
 
 | Analysis | Main scripts |
 | --- | --- |
-| Case-control PWAS | `estra_pwas.R`, `stratify_pwas.R` |
-| PWAS with separate and joint adjustment for BMI and lifetime smoking | `pwas_bmi_smoking.R`, `pwas_matched_sensitivity.R` |
-| GO enrichment, protein annotation and STRING networks | `go_enrichment.R`, `go_enrichment_by_direction.R`<br>`protein_annotation.R`, `plot_string_networks.R` |
+| Case-control PWAS | `case_control_pwas.R` |
+| GO enrichment, protein annotation and STRING networks | `enrichment.R` |
 | UK Biobank support and IMAGEN PheWAS | `ukb_support.R`, `imagen_phewas.R`<br>`phewas_health_items.R`, `phewas_fdr.R` |
 | sCCA and bootstrap confidence intervals | `run_scca_missing_le20.R`, `bootstrap_fixed_outer_scores.R` |
 | Forward and reverse Mendelian randomisation | `forward_mr.R`, `forward_mr_sensitivity.R`, `reverse_mr.R` |
