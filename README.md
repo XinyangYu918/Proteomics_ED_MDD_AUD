@@ -2,7 +2,10 @@
 
 # Shared and distinct plasma proteomic signatures across eating disorders, depression and alcohol use disorder
 
-This repository accompanies a plasma proteomics study of anorexia nervosa, bulimia nervosa, major depressive disorder and alcohol use disorder. We examined case–control protein associations in ESTRA and STRATIFY, sought external support in UK Biobank, and followed up the findings using PheWAS and sCCA in IMAGEN, bidirectional Mendelian randomisation and colocalisation. We also trained elastic-net classifiers, evaluated proteomic scores in participants outside model development, and assessed their contribution to multimodal models in IMAGEN.
+This repository accompanies a plasma proteomics study of anorexia nervosa, bulimia nervosa, major depressive disorder and alcohol use disorder. 
+
+We examined case-control protein associations in ESTRA and STRATIFY, sought external support in UK Biobank, and followed up the findings using PheWAS and sCCA in IMAGEN, bidirectional Mendelian randomisation and colocalisation. 
+We also trained elastic-net classifiers, evaluated proteomic scores in participants outside model development, and assessed their contribution to multimodal models in IMAGEN.
 
 | Analysis | Main scripts |
 | --- | --- |
